@@ -12,7 +12,7 @@ I configurem el nostre usuari amb les comandes:
 # Git a Visual Studio
 
 Obrim una terminal i fiquem les següents comandes:
-$ git init
-$ git add -A
-$ git commit -m “Inici bootstrap”
+* $ git init
+* $ git add -A
+* $ git commit -m “Inici bootstrap”
 
