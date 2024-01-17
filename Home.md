@@ -23,7 +23,7 @@
 
 ### 4. Barra de navegació
 * Navbar
-* D
+* 
 
 ### 5. Pàgines
 
