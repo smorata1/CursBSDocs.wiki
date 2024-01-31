@@ -16,7 +16,8 @@
 * Color
 * Botons 
 * Cards 
-* Imatges
+* [Imatges](https://github.com/smorata1/CursBSDocs/wiki/Imatges)
+
 
 
 
