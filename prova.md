@@ -10,7 +10,7 @@
     * L'**Equal-width**: amb el qual definim la mida de les columnes.  
     * **Row columns**: Per fer taules o seccions informatives més petites
 * **Format**:
-  * Mínim **3 **tipus d'**alineació de text** diferent
+  * Mínim **3** tipus d'**alineació de text** diferent
   * Mínim **4** recursos de **format de text** (bold, capital, italics, etc)
   * S'ha d'incloure diferents **colors de background i de texts** per poder veure la separació entre elements.
 * **Components**:
