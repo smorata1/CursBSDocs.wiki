@@ -1,5 +1,5 @@
 
-
+Per a l'avaluació de la pàgina es tindran en compte els següents punts:
 
 * **Organització i contingut**: Es valorarà que la pàgina estigui estructurada de forma clara, s'hagin aprofitat els recursos de bootstrap i que el contigunt (text, imatges, etc) siguin adequades en contingut i forma.
 * **Faltes d'ortografia**: Penalitzaran les faltes d'ortografia.
