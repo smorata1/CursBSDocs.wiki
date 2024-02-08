@@ -18,7 +18,7 @@ Per a l'avaluació de la pàgina es tindran en compte els següents punts:
   * **Imatges**: La pàgina ha de ser molt visual, per tant, s'han d'incloure un número considerable d'imatges
   * **Botons/enllaços**: s'ha d'incloure mínim un enllaç a cada pàgina que porti a la resta de pàgines de la web
   * **Enllaços externs**: s'han d'incloure mínim 3 enllaços externs (es poden utilitzar al navegador)
-  * **Navegador**: Ha d'incloure un navegador amb enllaços.
+  * **Navegador**: Ha d'incloure un navegador amb mínim dos enllaços (un a la pàgina inicial, i l'altre a l'altra o altres pàgines).
 * **Responsive**: La pàgina s'ha d'adaptar almenys a dos mides de pantalla
   * Grid system: que canviï el número de columnes i la mida d'aquestes amb partir d'un o més breackpoints
   * Que l'alineació canviï a partir d'un o més breakpoints
